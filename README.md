@@ -10,6 +10,15 @@ Mov.ibes Editor is an independent product. It is not affiliated with or endorsed
 - Node.js 18 or later.
 - Recommended: ffmpeg, whose `ffprobe` reads the length of video and audio files. Without it, Claude asks you for the duration.
 
+## Install (authorized people only)
+
+You need access to this private repository and GitHub signed in on your computer.
+
+```
+claude plugin marketplace add movibes222-design/movibes-claude-plugin
+claude plugin install movibes-editor@movibes
+```
+
 ## How to use it
 
 1. Put your media in `Movies/Movibes` (macOS) or `Videos\Movibes` (Windows).

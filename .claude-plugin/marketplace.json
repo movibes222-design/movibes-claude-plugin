@@ -1,0 +1,17 @@
+{
+  "name": "movibes",
+  "owner": {
+    "name": "Mov.ibes",
+    "email": "soporte@movibes.co"
+  },
+  "metadata": {
+    "description": "Private Mov.ibes plugins"
+  },
+  "plugins": [
+    {
+      "name": "movibes-editor",
+      "source": "./",
+      "description": "Edit CapCut desktop projects from Claude, locally, with backup and undo."
+    }
+  ]
+}
