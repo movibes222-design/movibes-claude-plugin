@@ -5,7 +5,7 @@
     "email": "soporte@movibes.co"
   },
   "metadata": {
-    "description": "Private Mov.ibes plugins"
+    "description": "Mov.ibes plugins for Claude"
   },
   "plugins": [
     {
