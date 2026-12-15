@@ -1,0 +1,18 @@
+{
+  "name": "movibes-editor",
+  "displayName": "Mov.ibes Editor",
+  "version": "1.0.0",
+  "description": "Edit CapCut desktop projects from Claude on macOS and Windows: create projects, place and trim clips, set speed and volume, add text, SRT subtitles, transitions and filters. Runs locally, backs up before every change, and can undo.",
+  "author": {
+    "name": "Mov.ibes",
+    "url": "https://movibes.co"
+  },
+  "homepage": "https://movibes.co",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "video-editing",
+    "subtitles",
+    "timeline",
+    "capcut"
+  ]
+}
